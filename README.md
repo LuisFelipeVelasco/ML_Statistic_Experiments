@@ -16,7 +16,7 @@ Each experiment lives in its own folder, usually as a Jupyter notebook with expl
 
 ## Getting Started
 
-The notebooks are designed to run in **Google Colab** (each includes an "Open in Colab" badge).
+The notebooks are designed to run in **Google Colab**.
 
 Typical dependencies:
 
